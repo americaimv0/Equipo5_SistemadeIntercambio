@@ -19,8 +19,8 @@ from django.urls import path
 from practica import views
 
 urlpatterns = [
-    path('', views.inicio, name='inicio'),
-    path('Donacion/', views.Donacion, name='Donacion'),
-    path('Intercambio/', views.Intercambio, name='Intercambio'),
-    path('Prestamo/', views.Prestamo, name='Prestamo'),
+    path('', views.inicio),
+    path('Donacion', views.Donacion),
+    path('Intercambio', views.Intercambio),
+    path('Prestamo', views.Prestamo),
 ]
