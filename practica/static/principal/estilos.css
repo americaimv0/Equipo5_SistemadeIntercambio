@@ -128,3 +128,10 @@ footer a {
     background-color: rgb(116, 192, 240);
     color: white;
 }
+.Prestación {
+    background-color: rgb(199, 218, 230);
+    color: white;
+    padding: 25px 15px;
+    border: 2px solid rgb(127, 168, 192);
+    text-align: left;
+}
