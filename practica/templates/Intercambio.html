@@ -1,79 +1,106 @@
+
+{% load static %}
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title> DONACION </title>
-    {% load static %}
-    <link rel="stylesheet" href="{% static 'practica/estilos.css' %}">
+    <title>Intercambio - DE MANO EN MANO</title>
+    <link rel="stylesheet" href="{% static 'principal/estilos.css' %}">
 </head>
+
 <body>
+
     <header>
-        <h1> </h1>
-        <p> </p>
+        <h1>DE MANO EN MANO</h1>
+        <p>"Conectamos lo que tienes con quien lo necesita."</p>
     </header>
 
     <nav>
         <a href="/">Inicio</a>
-        <a href="/Donacion/">Donacion</a>
+        <a href="/Donacion/">Donación</a>
         <a href="/Intercambio/">Intercambio</a>
-        <a href="/Prestamo/">Prestamo</a>
+        <a href="/Prestamo/">Préstamo</a>
     </nav>
 
-     <main>
-        <section class="Intercambio">
-            <h2> Intercambio </h2>
+    <main>
 
-            <p>En este apartado </p>
+        <section class="seccion-pagina">
+            <h2>Intercambio</h2>
+
+            <p>
+                En este apartado puedes intercambiar objetos que ya no
+                utilizas por otros que necesites. La idea es que ambas
+                personas lleguen a un acuerdo y puedan aprovechar
+                diferentes artículos sin tener que comprarlos.
+            </p>
         </section>
-        <div ="hola">
 
-                <section class="adios">
-                    <h3>Mesa de madera</h3>
-                    <p>En buen estado, ideal para estudio o comedor pequeño.</p>
-                    <p><strong>Categoría:</strong> Muebles</p>
-                    <img src="{% static 'principal/imagenes/Mesa.jpg' %}" alt="Imagen relacionada al producto ofrecido" class="imagen-estilo">
-                </section>
+        <section>
+            <h2>Artículos disponibles para intercambio</h2>
 
-                <section class="hola 2">
-                    <h3>Libros de preparatoria</h3>
-                    <p>Matemáticas y literatura de semestres anteriores.</p>
-                    <p><strong>Categoría:</strong> Libros</p>
-                    <img src="{% static 'principal/imagenes/Libros.jpg' %}" alt="Imagen relacionada al producto ofrecido" class="imagen-estilo">
-                </section>
+            <div class="tarjeta-articulo">
+                <h3>Mesa de madera</h3>
+                <p>En buen estado, ideal para estudio o comedor pequeño.</p>
+                <p><strong>Categoría:</strong> Muebles</p>
+                <p><strong>Tipo:</strong> Intercambio</p>
+
+                <img src="{% static 'principal/imagenes/Mesa.jpg' %}"
+                     alt="Mesa de madera"
+                     class="imagen-estilo">
             </div>
-        </section>
 
+            <div class="tarjeta-articulo">
+                <h3>Libros de preparatoria</h3>
+                <p>Matemáticas y literatura de semestres anteriores.</p>
+                <p><strong>Categoría:</strong> Libros</p>
+                <p><strong>Tipo:</strong> Intercambio</p>
+
+                <img src="{% static 'principal/imagenes/Libros.jpg' %}"
+                     alt="Libros de preparatoria"
+                     class="imagen-estilo">
+            </div>
+
+        </section>
 
         <section>
             <h2>¿Cómo te ayudamos?</h2>
-            <section>
-                <h3>Intercambio facil</h3>
-                <p>Permite donar ropa, comida, juguetes, muebles y cualquier articulo en buen estado a quien mas lo necesite.</p>
+
+            <section class="tarjeta-servicio">
+                <h3>Intercambios fáciles</h3>
+                <p>Permite cambiar objetos que ya no utilizas por otros que necesitas.</p>
             </section>
-            <section class="Intercambio-Conecta">
-                <h3>Conectar donantes y personas </h3>
-                <p>Conectar a quienes tienen algo para donar con familas y organizaciones que lo esten buscando en tu zona.</p>
+
+            <section class="tarjeta-servicio">
+                <h3>Conectar personas</h3>
+                <p>Facilitamos el contacto entre personas que quieren intercambiar sus artículos.</p>
             </section>
-            <section class="Intercambio-Solidaria">
-                <h3>Ayuda solidaria</h3>
-                <p>Fomentar la solidaridad y el apoyo mutuo entre vecinos atravez de la donacion.</p>
+
+            <section class="tarjeta-servicio">
+                <h3>Ahorrar en comunidad</h3>
+                <p>Ayudamos a conseguir artículos sin tener que gastar dinero en comprarlos nuevos.</p>
             </section>
-            <section class="Intercambio-Apoyo">
-                <h3>Apoyo a familias</h3>
-                <p>Ayudar a las familas a conseguir lo que necesitan si gastar, gracias adonacioes de la comunidad.</p>
+
+            <section class="tarjeta-servicio">
+                <h3>Reutilizar objetos</h3>
+                <p>Promovemos que los objetos en buen estado tengan una segunda oportunidad.</p>
             </section>
-            <section class="Intercambio-Impacto">
-                <h3>Impacto ambiental</h3>
-                <p>Reducir la generacion de residuos dando una nueva oportunidad a cosa en buen estado en lugar de tirarlas.</p>
+
+            <section class="tarjeta-servicio">
+                <h3>Apoyo entre vecinos</h3>
+                <p>Fomentamos la colaboración y la ayuda mutua dentro de la comunidad.</p>
             </section>
+
         </section>
 
-        
     </main>
 
-<footer>
-    <p>&copy; 2026 - Proyecto de Intercambio | 
-    <a href="/">Volver a Inicio</a></p>
-</footer>
+    <footer>
+        <p>
+            &copy; 2026 - DE MANO EN MANO
+            | Proyecto de intercambio local
+            | <a href="/">Volver a Inicio</a>
+        </p>
+    </footer>
+
 </body>
 </html>

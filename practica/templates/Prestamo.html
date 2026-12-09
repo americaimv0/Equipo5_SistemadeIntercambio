@@ -1,0 +1,145 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Préstamo - DE MANO EN MANO</title>
+    <link rel="stylesheet" href="{% static 'principal/estilos.css' %}">
+</head>
+
+<body>
+
+    <header>
+        <h1>DE MANO EN MANO</h1>
+        <p>"Conectamos lo que tienes con quien lo necesita."</p>
+    </header>
+
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/Donacion/">Donación</a>
+        <a href="/Intercambio/">Intercambio</a>
+        <a href="/Prestamo/">Préstamo</a>
+    </nav>
+
+    <main>
+
+        <section class="seccion-pagina">
+            <h2>Préstamo</h2>
+
+            <p>
+                En este apartado puedes prestar objetos que otras personas
+                necesiten por un tiempo determinado. También puedes
+                encontrar artículos que te sean útiles sin tener que
+                comprarlos. La idea es ayudarnos entre todos, cuidando
+                los objetos y devolviéndolos en buenas condiciones.
+            </p>
+        </section>
+
+        <section class="seccion-pagina">
+            <h2>¿Quieres prestar algún artículo?</h2>
+            
+            <p>
+                Comparte los objetos que tienes disponibles
+                para ayudar a otras personas de tu comunidad.
+            </p>
+             <a href="/Publicar/" class="boton-publicar">
+                 Publicar un artículo 
+                </a>
+            </section>
+        <section>
+            <h2>Artículos disponibles para préstamo</h2>
+
+            <div class="tarjeta-articulo">
+                <h3>Mesa de madera</h3>
+
+                <p>
+                    Mesa en buen estado que puede utilizarse
+                    para estudiar o realizar diferentes actividades.
+                </p>
+
+                <p><strong>Categoría:</strong> Muebles</p>
+                <p><strong>Disponibilidad:</strong> Disponible</p>
+                <p><strong>Tiempo de préstamo:</strong> 7 días</p>
+
+                <img src="{% static 'principal/imagenes/Mesa.jpg' %}"
+                     alt="Mesa de madera"
+                     class="imagen-estilo">
+            </div>
+
+            <div class="tarjeta-articulo">
+                <h3>Libros de preparatoria</h3>
+
+                <p>
+                    Libros de matemáticas y literatura que pueden
+                    utilizarse para estudiar o realizar tareas.
+                </p>
+
+                <p><strong>Categoría:</strong> Libros</p>
+                <p><strong>Disponibilidad:</strong> Disponible</p>
+                <p><strong>Tiempo de préstamo:</strong> 15 días</p>
+
+                <img src="{% static 'principal/imagenes/Libros.jpg' %}"
+                     alt="Libros de preparatoria"
+                     class="imagen-estilo">
+            </div>
+
+        </section>
+
+        <section>
+            <h2>¿Cómo te ayudamos?</h2>
+
+            <section class="tarjeta-servicio">
+                <h3>Préstamos fáciles</h3>
+                <p>
+                    Puedes conseguir objetos que necesitas por un tiempo
+                    sin tener que comprarlos.
+                </p>
+            </section>
+
+            <section class="tarjeta-servicio">
+                <h3>Compartir con la comunidad</h3>
+                <p>
+                    Conectamos a personas que pueden prestar algún objeto
+                    con quienes lo necesitan.
+                </p>
+            </section>
+
+            <section class="tarjeta-servicio">
+                <h3>Ahorrar dinero</h3>
+                <p>
+                    Ayudamos a reducir gastos al utilizar artículos
+                    prestados en lugar de comprarlos nuevos.
+                </p>
+            </section>
+
+            <section class="tarjeta-servicio">
+                <h3>Responsabilidad</h3>
+                <p>
+                    Fomentamos el cuidado de los objetos y su devolución
+                    en buenas condiciones.
+                </p>
+            </section>
+
+            <section class="tarjeta-servicio">
+                <h3>Ayuda entre vecinos</h3>
+                <p>
+                    Promovemos la confianza y el apoyo entre las personas
+                    de nuestra comunidad.
+                </p>
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 - DE MANO EN MANO
+            | Proyecto de intercambio local
+            | <a href="/">Volver a Inicio</a>
+        </p>
+    </footer>
+
+</body>
+</html>
