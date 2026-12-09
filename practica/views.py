@@ -4,7 +4,7 @@ def inicio(request):
     return render(request, 'inicio.html') 
 
 def formregistro(request):
-    return render(request, 'registro')
+    return render(request, 'formregistro.html')
 
 def Donacion(request):
     return render(request, 'Donacion.html')
