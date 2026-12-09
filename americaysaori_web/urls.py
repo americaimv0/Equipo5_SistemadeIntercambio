@@ -20,7 +20,7 @@ from practica import views
 
 urlpatterns = [
     path('', views.inicio),
-    path('fromregistro', views.formregistro, name='registro'),
+    path('formregistro', views.formregistro, name='registro'),
     path('inicio/', views.inicio),
     path('Donacion/', views.Donacion, name='Donacion'),
     path('Intercambio/', views.Intercambio, name='Intercambio'),
