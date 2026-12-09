@@ -116,7 +116,7 @@ footer a {
 .boton-publicar {
     display: inline-block;
     background-color: rgb(97, 172, 216);
-    color: rgb(255, 229, 229);
+    color: rgb(250, 219, 219);
     padding: 12px 20px;
     text-decoration: none;
     font-weight: bold;
@@ -125,6 +125,6 @@ footer a {
 }
 
 .boton-publicar:hover {
-    background-color: rgb(70, 145, 190);
+    background-color: rgb(116, 192, 240);
     color: white;
 }
