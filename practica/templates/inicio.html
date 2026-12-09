@@ -1,10 +1,10 @@
-{%load static%}
+
+{% load static %}
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title> DE MANO EN MANO </title>
-    {% load static %}
+    <title>DE MANO EN MANO</title>
     <link rel="stylesheet" href="{% static 'principal/estilos.css' %}">
 </head>
 <body>
@@ -24,99 +24,117 @@
         <section class="seccion-destacada">
             <h2>Bienvenido a DE MANO EN MANO</h2>
 
-            <p> De Mano en Mano es una plataforma de intercambio local
-            que busca conectar a personas de una misma comunidad.
-            Aquí puedes ofrecer objetos que ya no necesitas y encontrar
-            cosas que te sean útiles, como ropa, libros, tecnología,
-            artículos del hogar o herramientas. La idea es aprovechar
-            lo que tenemos, ahorrar y ayudar a otras personas,
-            dándole una segunda oportunidad a los objetos.</p>
-            <img src="{% static 'principal/imagenes/Manos.jpg' %}" alt="Imagen relacionada a lo que queremos trabajar" class="imagen-estilo">
+            <p>
+                De Mano en Mano es una plataforma de intercambio local
+                que busca conectar a personas de una misma comunidad.
+                Aquí puedes ofrecer objetos que ya no necesitas y encontrar
+                cosas que te sean útiles, como ropa, libros, tecnología,
+                artículos del hogar o herramientas. La idea es aprovechar
+                lo que tenemos, ahorrar y ayudar a otras personas,
+                dándole una segunda oportunidad a los objetos.
+            </p>
+
+            <img src="{% static 'principal/imagenes/Manos.jpg' %}"
+                 alt="Imagen relacionada a lo que queremos trabajar"
+                 class="imagen-estilo">
         </section>
 
         <section>
             <h2>¿Cómo te ayudamos?</h2>
+
             <section class="tarjeta-servicio">
                 <h3>Intercambios fáciles</h3>
                 <p>Puedes intercambiar o donar objetos que ya no utilizas
                 y encontrar algo que necesites sin gastar de más.</p>
-                <img src="{% static 'principal/imagenes/intercambio_facil.jpg' %}" alt="Imagen relacionada al intercambio" class="imagen-servicio">
+                <img src="{% static 'principal/imagenes/intercambio_facil.jpg' %}"
+                     alt="Imagen relacionada al intercambio"
+                     class="imagen-servicio">
             </section>
+
             <section class="tarjeta-servicio">
                 <h3>Conectar personas</h3>
-                <p> Facilitamos el contacto entre quienes ofrecen
+                <p>Facilitamos el contacto entre quienes ofrecen
                 algún objeto y quienes están buscando algo
                 que les pueda servir.</p>
-                <img src="{% static 'principal/imagenes/Conecta.jpg' %}" alt="Imagen relacionada a la comunicacion" class="imagen-servicio">
+                <img src="{% static 'principal/imagenes/Conecta.jpg' %}"
+                     alt="Imagen relacionada a la comunicacion"
+                     class="imagen-servicio">
             </section>
+
             <section class="tarjeta-servicio">
                 <h3>Reutilizar y aprovechar</h3>
                 <p>Promovemos que los objetos en buen estado
                 sigan siendo útiles en lugar de terminar
                 olvidados o convertirse en basura.</p>
-                <img src="{% static 'principal/imagenes/Reutilizacion.jpg' %}" alt="Imagen relacionada a la economia circular" class="imagen-servicio">
+                <img src="{% static 'principal/imagenes/Reutilizacion.jpg' %}"
+                     alt="Imagen relacionada a la economia circular"
+                     class="imagen-servicio">
             </section>
+
             <section class="tarjeta-servicio">
                 <h3>Ahorrar en comunidad</h3>
                 <p>El intercambio permite conseguir artículos
                 necesarios sin tener que comprarlos nuevos,
                 ayudando a reducir los gastos de las familias.</p>
-                <img src="{% static 'principal/imagenes/Ahorro.jpg' %}" alt="Imagen relacionada al ahorro" class="imagen-servicio">
+                <img src="{% static 'principal/imagenes/Ahorro.jpg' %}"
+                     alt="Imagen relacionada al ahorro"
+                     class="imagen-servicio">
             </section>
+
             <section class="tarjeta-servicio">
                 <h3>Cuidar el medio ambiente</h3>
                 <p>Al darles una segunda vida a los objetos,
                 contribuimos a reducir los residuos y
                 aprovechamos mejor los recursos que tenemos.</p>
-                <img src="{% static 'principal/imagenes/Impacto_ambiental.jpg' %}" alt="Imagen relacionada al Impacto ambiental" class="imagen-servicio">
+                <img src="{% static 'principal/imagenes/Impacto_ambiental.jpg' %}"
+                     alt="Imagen relacionada al impacto ambiental"
+                     class="imagen-servicio">
             </section>
         </section>
 
         <section>
             <h2>¿Cómo funciona?</h2>
-            <p>Participar en  es sencillo.
+            <p>Participar en DE MANO EN MANO es sencillo.
             Solo tienes que seguir estos pasos:</p>
+
             <ol>
-                <li>Publica lo que quieres compartir:</strong>
-                Agrega los objetos que ya no utilizas,
-                indicando qué ofreces y en qué estado se encuentran.</li>
+                <li>
+                    <strong>Publica lo que quieres compartir:</strong>
+                    Agrega los objetos que ya no utilizas,
+                    indicando qué ofreces y en qué estado se encuentran.
+                </li>
 
-                 </li>
+                <li>
+                    <strong>Busca lo que necesitas:</strong>
+                    Revisa los artículos disponibles y encuentra
+                    alguno que pueda ser de tu interés.
+                </li>
 
-            <li>
-                <strong>Busca lo que necesitas:</strong>
-                Revisa los artículos disponibles y encuentra
-                alguno que pueda ser de tu interés.
-            </li>
+                <li>
+                    <strong>Acuerda el intercambio:</strong>
+                    Ponte en contacto con la otra persona
+                    para proponer un trueque o una donación.
+                </li>
 
-            <li>
-                <strong>Acuerda el intercambio:</strong>
-                Ponte en contacto con la otra persona
-                para proponer un trueque o una donación.
-            </li>
+                <li>
+                    <strong>Realiza la entrega:</strong>
+                    Acuerda un lugar seguro para entregar
+                    y recibir los objetos.
+                </li>
+            </ol>
 
-            <li>
-                <strong>Realiza la entrega:</strong>
-                Acuerda un lugar seguro para entregar
-                y recibir los objetos.
-            </li>
-        </ol>
+            <img src="{% static 'principal/imagenes/Pochaco.jpg' %}"
+                 alt="Ilustración de apoyo al funcionamiento de la plataforma"
+                 class="imagen-estilo">
+        </section>
+    </main>
 
-        <img src="{% static 'principal/imagenes/Pochaco.jpg' %}"
-             alt="Ilustración de apoyo al funcionamiento de la plataforma"
-             class="imagen-estilo">
-    </section>
-
-</main>
-
-
-<!-- Pie de página -->
-<footer>
-    <p>
-        &copy; 2026 - DE MANO EN MANO
-        | Proyecto de intercambio local
-        | <a href="/datos/">Ir a la página de datos</a>
-    </p>
-</footer>
+    <footer>
+        <p>
+            &copy; 2026 - DE MANO EN MANO
+            | Proyecto de intercambio local
+            | <a href="/datos/">Ir a la página de datos</a>
+        </p>
+    </footer>
 </body>
 </html>
