@@ -1,7 +1,10 @@
 from django.shortcuts import render
 
 def inicio(request):
-    return render(request, 'inicio.html') # O 'practica/inicio.html' según tu estructura
+    return render(request, 'inicio.html') 
+
+def formregistro(request):
+    return render(request, 'registro')
 
 def Donacion(request):
     return render(request, 'Donacion.html')

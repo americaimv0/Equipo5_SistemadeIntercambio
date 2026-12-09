@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> REGISTRO DE SESIÓN  </title>
+
+    <link rel="stylesheet" href="{% static 'principal/estilos.css' %}">
+</head>
+
+<body> 
+
+    <header>
+        <h1> Registra los datos solicitados </h1>
+
+        <nav>
+            <ul>
+            <a href="inicio/">Inicio</a>
+            <a href="/Donacion/">Donacion</a>
+            <a href="/Intercambio/">Intercambio</a>
+            <a href="/Prestamo/">Prestamo</a>
+            </ul>
+        </nav>
+    </header
+<form action="{% url 'registro' %}" method="POST">
+    {% csrf_token %}
+    <label> Nombre: </label>
+    <input type="text" name="nombre" placeholder="Escribe tu nombre" required> 
+    <label> Apellido Paterno: </label>
+    <input type="text" name="ApellidoP" placeholder="Escribe tu apellido paterno" required>
+    <label> Apellido Materno: </label>
+    <input type="text" name="ApellidoM" placeholder="Escribe tu apellido materno">
+    <label> Edad: </label>
+    <input type="number" name="Edad" min="14" max="25" placeholder="Escribe tu edad" required>
+    <label> Genero: </label>
+    <input type="radio" name="Genero" value="Femenino">Femenino
+    <input type="radio" name="Genero" value="Masculino">Masculino<br><br>
+    <label> Intereses: </label>
+    <input type="checkbox" name="Intereses" value="Futbol">Futbol
+    <input type="checkbox" name="Intereses" value="Musica">Musica
+    <input type="checkbox" name="Intereses" value="Videojuegos">Videojuegos
+    <input type="checkbox" name="Intereses" value="Salir a pasear">Salir a pasear <br><br>
+    <button type="submit"> Guardar </button>
+</form>
+    <footer>
+        <p> &copy; 2026 - Proyecto de Práctica | <a href="/">Volver a Inicio </p>
+    </footer>
+
+</body>
+</html>
