@@ -1,4 +1,5 @@
 
+
 body {
     background-color: rgb(255, 252, 206);
     color: #111111;
@@ -112,7 +113,6 @@ footer a {
     border: 2px solid floralwhite;
 }
 
-
 .boton-publicar {
     display: inline-block;
     background-color: rgb(97, 172, 216);
@@ -128,16 +128,53 @@ footer a {
     background-color: rgb(116, 192, 240);
     color: white;
 }
-.Prestación {
+
+.Prestacion {
     background-color: rgb(199, 218, 230);
     color: white;
     padding: 25px 15px;
     border: 2px solid rgb(127, 168, 192);
     text-align: left;
 }
-input[type="radio"]{
-    accent-color: #b4e2f0;
-    width: 18px;
-    height: 15px;
+
+.Registros {
+    background-color: hsl(58, 92%, 81%);
+    width: 90%;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="email"],
+form textarea,
+form select {
+    width: 95%;
+    padding: 10px;
+    margin: 6px 0;
+    border: 1px solid gainsboro;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+form input[type="radio"],
+form input[type="checkbox"] {
+    accent-color: #a2ecff;
     cursor: pointer;
+}
+
+form button {
+    background-color: rgb(97, 172, 216);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: rgb(70, 145, 190);
 }

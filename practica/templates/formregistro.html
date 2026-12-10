@@ -17,14 +17,17 @@
         <nav>
             <ul>
             <a href="inicio/">Inicio</a>
-            <a href="/formregistro/">registro</a>
             <a href="/Donacion/">Donacion</a>
             <a href="/Intercambio/">Intercambio</a>
             <a href="/Prestamo/">Prestamo</a>
             </ul>
         </nav>
     </header
+<<<<<<< HEAD
 <form action="{% url 'registro' %}" method="POST" class="registro">
+=======
+    <form action="{% url 'Registro' %}" method="POST">
+>>>>>>> 9fb83c99ab1bb077e60f2eff15aa7042d92914b9
     {% csrf_token %}
     <label> Nombre: </label>
     <input type="text" name="nombre" placeholder="Escribe tu nombre" required> 
