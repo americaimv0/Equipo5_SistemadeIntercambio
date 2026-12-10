@@ -23,7 +23,7 @@
             </ul>
         </nav>
     </header
-<form action="{% url 'registro' %}" method="POST">
+    <form action="{% url 'Registro' %}" method="POST">
     {% csrf_token %}
     <label> Nombre: </label>
     <input type="text" name="nombre" placeholder="Escribe tu nombre" required> 
