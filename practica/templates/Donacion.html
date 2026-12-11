@@ -11,15 +11,15 @@
         <h1>DE MANO EN MANO</h1>
         <p>"Conectamos lo que tienes con quien lo necesita."</p>
     </header>
+<nav>
+    <a href="{% url 'inicio' %}">Inicio</a>
+    <a href="{% url 'registro' %}">Registro</a>
+    <a href="{% url 'donacion' %}">Donación</a>
+    <a href="{% url 'intercambio' %}">Intercambio</a>
+    <a href="{% url 'prestamo' %}">Préstamo</a>
+</nav>
 
-    <nav>
-        <a href="inicio/">inicio</a>
-        <a href="Registro/">Registro</a>
-        <a href="Donacion/">Donacion</a>
-        <a href="Intercambio/">Intercambio</a>
-        <a href="Prestamo/">Prestamo</a>
-    </nav>
-
+<form action="{% url 'donacion' %}" method="POST"></form>
     <main>
         <section class="Donacion">
             <h2>Donación </h2>

@@ -136,14 +136,13 @@ footer a {
     border: 2px solid rgb(127, 168, 192);
     text-align: left;
 }
-<<<<<<< HEAD
+
 input[type="radio"]{
     accent-color: #b4e2f0;
     width: 18px;
     height: 15px;
     cursor: pointer;
 }
-=======
 
 .Registros {
     background-color: hsl(58, 92%, 81%);
@@ -186,4 +185,3 @@ form button {
 form button:hover {
     background-color: rgb(70, 145, 190);
 }
->>>>>>> d6844f2e01686c28a8846af0391ff064ffbbac36

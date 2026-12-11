@@ -14,18 +14,18 @@
     <header>
         <h1> Registra los datos solicitados </h1>
 
-        <nav>
-            <ul>
-            <a href="inicio/">inicio</a>
-            <a href="Registro/">Registro</a>
-            <a href="Donacion/">Donacion</a>
-            <a href="Intercambio/">Intercambio</a>
-            <a href="Prestamo/">Prestamo</a>
-            </ul>
-        </nav>
+      
+<nav>
+    <a href="{% url 'inicio' %}">Inicio</a>
+    <a href="{% url 'registro' %}">Registro</a>
+    <a href="{% url 'donacion' %}">Donación</a>
+    <a href="{% url 'intercambio' %}">Intercambio</a>
+    <a href="{% url 'prestamo' %}">Préstamo</a>
+</nav>
+
     </header>
     
-<form action="{% url 'Registro' %}" method="POST">
+<form action="{% url 'registro' %}" method="POST">
     {% csrf_token %}
     <br><br>
     <label> Nombre: </label> <br><br>
