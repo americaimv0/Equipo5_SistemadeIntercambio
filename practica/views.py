@@ -3,8 +3,9 @@ from django.shortcuts import render
 def inicio(request):
     return render(request, 'inicio.html') 
 
-def formregistro(request):
-    return render(request, 'formregistro.html')
+def Registro(request):
+    
+    return render(request, 'Registro.html')
 
 def Donacion(request):
     return render(request, 'Donacion.html')

@@ -1,4 +1,3 @@
-
 {% load static %}
 <!DOCTYPE html>
 <html lang="es">
@@ -14,11 +13,11 @@
     </header>
 
     <nav>
-        <a href="/">Inicio</a>
-        <a href="/formregistro/">registro</a>
-        <a href="/Donacion/">Donacion</a>
-        <a href="/Intercambio/">Intercambio</a>
-        <a href="/Prestamo/">Prestamo</a>
+        <a href="inicio">inicio</a>
+        <a href="Registro">Registro</a>
+        <a href="Donacion">Donacion</a>
+        <a href="Intercambio">Intercambio</a>
+        <a href="Prestamo">Prestamo</a>
     </nav>
 
     <main>
@@ -88,53 +87,15 @@
                 contribuimos a reducir los residuos y
                 aprovechamos mejor los recursos que tenemos.</p>
                 <img src="{% static 'principal/imagenes/Impacto_ambiental.jpg' %}"
-                }alt="Imagen relacionada al impacto ambiental"
+                    alt="Imagen relacionada al impacto ambiental"
                     class="imagen-servicio">
             </section>
-        </section>
-
-        <section>
-            <h2>¿Cómo funciona?</h2>
-            <p>Participar en DE MANO EN MANO es sencillo.
-            Solo tienes que seguir estos pasos:</p>
-
-            <ol>
-                <li>
-                    <strong>Publica lo que quieres compartir:</strong>
-                    Agrega los objetos que ya no utilizas,
-                    indicando qué ofreces y en qué estado se encuentran.
-                </li>
-
-                <li>
-                    <strong>Busca lo que necesitas:</strong>
-                    Revisa los artículos disponibles y encuentra
-                    alguno que pueda ser de tu interés.
-                </li>
-
-                <li>
-                    <strong>Acuerda el intercambio:</strong>
-                    Ponte en contacto con la otra persona
-                    para proponer un trueque o una donación.
-                </li>
-
-                <li>
-                    <strong>Realiza la entrega:</strong>
-                    Acuerda un lugar seguro para entregar
-                    y recibir los objetos.
-                </li>
-            </ol>
-
-            <img src="{% static 'principal/imagenes/Pochaco.jpg' %}"
-                alt="Ilustración de apoyo al funcionamiento de la plataforma"
-                class="imagen-estilo">
-        </section>
-    </main>
 
     <footer>
         <p>
             &copy; 2026 - DE MANO EN MANO
             | Proyecto de intercambio local
-            | <a href="/inicio/"> inicio</a>
+            | <a href="inicio"> inicio</a>
         </p>
     </footer>
 </body>

@@ -1,10 +1,10 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <title> DONACION </title>
-    {% load static %}
-    <link rel="stylesheet" href="{% static 'practica/estilos.css' %}">
+    <link rel="stylesheet" href="{% static 'principal/estilos.css' %}">
 </head>
 <body>
     <header>
@@ -13,10 +13,11 @@
     </header>
 
     <nav>
-        <a href="/">Inicio</a>
-        <a href="/Donacion/">Donacion</a>
-        <a href="/Intercambio/">Intercambio</a>
-        <a href="/Prestamo/">Prestamo</a>
+        <a href="inicio/">inicio</a>
+        <a href="Registro/">Registro</a>
+        <a href="Donacion/">Donacion</a>
+        <a href="Intercambio/">Intercambio</a>
+        <a href="Prestamo/">Prestamo</a>
     </nav>
 
     <main>
@@ -43,38 +44,11 @@
                     <p><strong>Categoría:</strong> Libros</p>
                     <img src="{% static 'principal/imagenes/Libros.jpg' %}" alt="Imagen relacionada al producto ofrecido" class="imagen-estilo">
                 </section>
-            </div>
-        </section>
-
-        <section>
-            <h2>¿Cómo te ayudamos?</h2>
-            <section class="Donacion Facil">
-                <h3>Donar facil y rapido</h3>
-                <p>Permite donar ropa, comida, juguetes, muebles y cualquier articulo en buen estado a quien mas lo necesite.</p>
-            </section>
-            <section class="Donacion Conecta">
-                <h3>Conectar donantes y personas </h3>
-                <p>Conectar a quienes tienen algo para donar con familas y organizaciones que lo esten buscando en tu zona.</p>
-            </section>
-            <section class="Donacion Solidaria">
-                <h3>Ayuda solidaria</h3>
-                <p>Fomentar la solidaridad y el apoyo mutuo entre vecinos atravez de la donacion.</p>
-            </section>
-            <section class="Donacion Apoyo">
-                <h3>Apoyo a familias</h3>
-                <p>Ayudar a las familas a conseguir lo que necesitan si gastar, gracias adonacioes de la comunidad.</p>
-            </section>
-            <section class="Donacion Impacto">
-                <h3>Impacto ambiental</h3>
-                <p>Reducir la generacion de residuos dando una nueva oportunidad a cosa en buen estado en lugar de tirarlas.</p>
-            </section>
-        </section>
-
         
     </main>
 
     <footer>
-        <p>&copy; 2026 - Proyecto de Práctica | <a href="/">Volver a Inicio</a></p>
+        <p>&copy; 2026 - Proyecto de Práctica | <a href="inicio">Volver a Inicio</a></p>
     </footer>
 </body>
 </html>

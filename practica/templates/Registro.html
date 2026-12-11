@@ -16,14 +16,16 @@
 
         <nav>
             <ul>
-            <a href="inicio/">Inicio</a>
-            <a href="/Donacion/">Donacion</a>
-            <a href="/Intercambio/">Intercambio</a>
-            <a href="/Prestamo/">Prestamo</a>
+            <a href="inicio/">inicio</a>
+            <a href="Registro/">Registro</a>
+            <a href="Donacion/">Donacion</a>
+            <a href="Intercambio/">Intercambio</a>
+            <a href="Prestamo/">Prestamo</a>
             </ul>
         </nav>
-    </header
-<form action="{% url 'registro' %}" method="POST">
+    </header>
+    
+<form action="{% url 'Registro' %}" method="POST">
     {% csrf_token %}
     <label> Nombre: </label>
     <input type="text" name="nombre" placeholder="Escribe tu nombre" required> 
@@ -39,7 +41,7 @@
     <button type="submit"> Guardar </button>
 </form>
     <footer>
-        <p> &copy; 2026 - Proyecto de Práctica | <a href="/">Volver a Inicio </p>
+        <p> &copy; 2026 - Proyecto de Práctica | <a href="inicio"> Volver a Inicio </a> </p>
     </footer>
 
 </body>

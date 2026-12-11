@@ -135,13 +135,8 @@ footer a {
     border: 2px solid rgb(127, 168, 192);
     text-align: left;
 }
-.Registros{
-    background-color: hsl(224, 59%, 66%);
-    width: 90%;
-    margin: 50px auto;
-    padding: 20px;
-    border-radius: 30px;
-    accent-color: #4c899c;
+input[type="radio"]{
+    accent-color: #b4e2f0;
     width: 18px;
     height: 15px;
     cursor: pointer;
