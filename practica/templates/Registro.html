@@ -27,14 +27,15 @@
     
 <form action="{% url 'Registro' %}" method="POST">
     {% csrf_token %}
-    <label> Nombre: </label>
-    <input type="text" name="nombre" placeholder="Escribe tu nombre" required> 
+    <br><br>
+    <label> Nombre: </label> <br><br>
+    <input type="text" name="nombre" placeholder="Escribe tu nombre" required>  <br><br>
     <label> Apellido Paterno: </label>
-    <input type="text" name="ApellidoP" placeholder="Escribe tu apellido paterno" required>
+    <input type="text" name="ApellidoP" placeholder="Escribe tu apellido paterno" required> <br><br>
     <label> Apellido Materno: </label>
-    <input type="text" name="ApellidoM" placeholder="Escribe tu apellido materno">
-    <label> Edad: </label>
-    <input type="number" name="Edad" min="10" placeholder="Escribe tu edad" required>
+    <input type="text" name="ApellidoM" placeholder="Escribe tu apellido materno">  <br><br>
+    <label> Edad: </label> <br><br>
+    <input type="number" name="Edad" min="10" placeholder="Escribe tu edad" required> <br><br>
     <label> Genero: </label>
     <input type="radio" name="Genero" value="Femenino">Femenino
     <input type="radio" name="Genero" value="Masculino">Masculino<br><br>
